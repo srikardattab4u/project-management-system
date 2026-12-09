@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A clear workspace for project planning and team collaboration.">
+  <title>Project Management System</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html"><span class="brand-mark">P</span><span>pms<span class="brand-dot">.</span></span></a>
+    <nav class="top-nav" aria-label="Main navigation">
+      <a href="projects.html">Projects</a><a href="tasks.html">Tasks</a><a href="dashboard.html">Workspace</a>
+    </nav>
+    <div class="header-actions"><a class="button button-quiet" href="login.html">Log in</a><a class="button button-primary" href="register.html">Get started <span aria-hidden="true">↗</span></a></div>
+  </header>
+
+  <main>
+    <section class="hero shell">
+      <div class="hero-copy">
+        <span class="eyebrow"><span class="eyebrow-dot"></span> A clearer way to work together</span>
+        <h1>Make good work<br><span class="text-accent">move forward.</span></h1>
+        <p class="hero-description">Bring projects, people, and progress into one calm workspace. Plan the next step and keep your team moving in the same direction.</p>
+        <div class="hero-actions"><a class="button button-primary button-large" href="dashboard.html">Explore the workspace <span aria-hidden="true">→</span></a><a class="text-link" href="projects.html">See project overview <span aria-hidden="true">↗</span></a></div>
+        <div class="trust-note"><span class="trust-icon">✓</span> A lightweight foundation for focused teams</div>
+      </div>
+      <aside class="status-card" aria-live="polite">
+        <div class="status-card-top"><span class="status-label">System status</span><span class="status-icon" aria-hidden="true">⌁</span></div>
+        <div class="status-row"><span id="backend-indicator" class="status-indicator is-loading"></span><strong id="backend-status">Loading</strong></div>
+        <p id="backend-message" class="status-message">Checking the backend connection…</p>
+        <div class="status-divider"></div>
+        <div class="status-meta"><span>API endpoint</span><code>localhost:8080</code></div>
+        <div class="status-meta"><span>Environment</span><span class="environment-tag">Local development</span></div>
+      </aside>
+    </section>
+    <section class="intro-strip shell"><div><span class="section-kicker">THE WORKSPACE</span><h2>Everything in view.<br>Nothing in the way.</h2></div><p>From a first project outline to the final task, keep the moving pieces close and the next action clear.</p></section>
+    <section class="feature-grid shell" aria-label="Workspace areas">
+      <article class="feature-card"><span class="feature-icon icon-lilac">▦</span><span class="feature-number">01 / PLAN</span><h3>Projects with purpose</h3><p>Set a direction, bring the right people together, and keep the goal easy to find.</p><a href="projects.html">Explore projects →</a></article>
+      <article class="feature-card"><span class="feature-icon icon-blue">✓</span><span class="feature-number">02 / PROGRESS</span><h3>Work that keeps moving</h3><p>Turn shared goals into manageable tasks and see progress at a glance.</p><a href="tasks.html">Explore tasks →</a></article>
+      <article class="feature-card"><span class="feature-icon icon-mint">◎</span><span class="feature-number">03 / FOCUS</span><h3>A calmer team view</h3><p>Make priorities visible, reduce status chasing, and spend more time doing.</p><a href="dashboard.html">View workspace →</a></article>
+    </section>
+  </main>
+  <footer class="site-footer shell"><a class="brand" href="index.html"><span class="brand-mark">P</span><span>pms<span class="brand-dot">.</span></span></a><span>Built for better team momentum.</span><span>© <span data-current-year></span> PMS</span></footer>
+  <script src="js/api.js" defer></script>
+  <script src="js/app.js" defer></script>
+</body>
+</html>

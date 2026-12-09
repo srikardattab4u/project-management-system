@@ -1,0 +1,6 @@
+.project-toolbar { margin-bottom: 16px; padding: 8px 11px; display: flex; align-items: center; justify-content: space-between; gap: 15px; border: 1px solid #e9ebf1; border-radius: 9px; background: #fff; }
+.filter-group { display: flex; gap: 5px; }
+.filter-pill { padding: 6px 10px; border: 1px solid transparent; border-radius: 7px; color: #8991a0; background: transparent; font-size: 10px; }
+.filter-pill.active { border-color: #e8e5fa; color: #5d4ac7; background: #fff; font-weight: 650; }
+.sample-note { color: #999fac; font-size: 9px; }
+@media (max-width: 700px) { .project-toolbar { align-items: flex-start; flex-direction: column; } }

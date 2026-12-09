@@ -1,0 +1,20 @@
+.snapshot-banner { position: relative; overflow: hidden; margin-bottom: 15px; padding: 22px 25px; display: flex; justify-content: space-between; align-items: center; gap: 25px; border-radius: 13px; color: #fff; background: linear-gradient(115deg, #5141b6, #7462db 66%, #9a8beb); }
+.snapshot-banner > div { position: relative; z-index: 1; }
+.banner-kicker { color: #d4cff8; font-size: 9px; font-weight: 750; letter-spacing: .12em; }
+.snapshot-banner h2 { margin: 6px 0 4px; font-size: 18px; letter-spacing: -.025em; }
+.snapshot-banner p { margin: 0; color: #ddd9fb; font-size: 10px; }
+.stats-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 13px; }
+.stat-card { padding: 16px 17px 14px; border: 1px solid #e9ebf1; border-radius: 11px; background: #fff; }
+.stat-card > span { display: block; color: #7e8798; font-size: 10px; font-weight: 600; }
+.stat-card > strong { display: block; margin-top: 7px; font-size: 27px; line-height: 1.15; letter-spacing: -.06em; }
+.stat-card small { display: block; margin-top: 6px; color: #a0a6b1; font-size: 9px; }
+.panel { margin-top: 15px; padding: 22px; border: 1px solid #e9ebf1; border-radius: 11px; background: #fff; }
+.panel h2 { margin: 10px 0 5px; font-size: 16px; }
+.panel p { margin: 0 0 11px; color: #8b93a1; font-size: 11px; }
+.board-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); align-items: start; gap: 13px; }
+.board-column { min-height: 230px; padding: 13px; border: 1px solid #e9ebf1; border-radius: 10px; background: #f2f3f7; }
+.column-heading { display: flex; align-items: center; gap: 8px; color: #6e7788; font-size: 11px; font-weight: 650; }
+.column-dot { width: 7px; height: 7px; border-radius: 50%; background: #a9aeba; }
+.column-dot.progress { background: #8977e8; }.column-dot.done { background: #4cb892; }
+.column-empty { margin: 35px 0 0; color: #9ba2ae; text-align: center; font-size: 10px; }
+@media (max-width: 700px) { .stats-grid { grid-template-columns: 1fr; } .stat-card { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 12px 14px; } .stat-card > strong { margin: 0; } .snapshot-banner { align-items: flex-start; flex-direction: column; padding: 20px; } .board-grid { grid-template-columns: 1fr; } .board-column { min-height: 115px; } .column-empty { margin-top: 20px; } }

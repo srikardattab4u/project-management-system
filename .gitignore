@@ -1,3 +1,15 @@
 
 # Maven build output
 target/
+
+# Local credentials and environment files
+.env
+.env.*
+!.env.example
+
+# Frontend packages (no package manager is required for the initial frontend)
+node_modules/
+
+# Logs and temporary files
+*.log
+*.tmp

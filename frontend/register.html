@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Create an account · PMS</title>
+  <link rel="stylesheet" href="css/style.css"><link rel="stylesheet" href="css/auth.css">
+</head>
+<body class="auth-page">
+  <header class="site-header auth-header"><a class="brand" href="index.html"><span class="brand-mark">P</span><span>pms<span class="brand-dot">.</span></span></a><a class="text-link" href="index.html">← Back to home</a></header>
+  <main class="auth-layout">
+    <section class="auth-aside"><span class="eyebrow"><span class="eyebrow-dot"></span> START WITH A CLEAR VIEW</span><h1>Make room<br>for <span class="text-accent">momentum.</span></h1><p>Bring your team's ideas, plans, and progress into a shared space.</p></section>
+    <section class="auth-card"><span class="section-kicker">GET STARTED</span><h2>Create your account</h2><p class="auth-subtitle">Registration will be connected to the backend in a later phase.</p>
+      <form data-auth-form><label for="name">Full name</label><input id="name" name="name" type="text" placeholder="Your name" autocomplete="name" required><label for="email">Email address</label><input id="email" name="email" type="email" placeholder="you@company.com" autocomplete="email" required><label for="password">Password</label><input id="password" name="password" type="password" placeholder="Create a password" autocomplete="new-password" required><button class="button button-primary button-full" type="submit">Create account <span aria-hidden="true">→</span></button><p class="form-notice" data-auth-message role="status" hidden></p></form>
+      <p class="auth-switch">Already have an account? <a href="login.html">Log in</a></p>
+    </section>
+  </main><script src="js/auth.js" defer></script>
+</body>
+</html>
